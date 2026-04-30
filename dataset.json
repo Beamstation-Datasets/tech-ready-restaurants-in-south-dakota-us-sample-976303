@@ -1,0 +1,22 @@
+{
+  "base_price": 3495,
+  "beamstation_catalog_url": "https://beamstation.com/datasets",
+  "beamstation_origin": "https://beamstation.com",
+  "category_group_name": "Restaurants",
+  "config_category": "sales",
+  "config_description": "The \"Low Hanging Fruit.\" They have the budget but need the tech.\n\nRestaurants well-established (Beam Score > 70) and performing (sentiments last 30 days > 10 that lack online reservation AND online ordering\n\nReady for technology adoption and modernization.",
+  "config_name": "Tech-Ready Restaurants in South Dakota, US",
+  "export_job_id": "809853ca-edc9-4bb6-835a-7e39ff9694ee",
+  "github_org": "Beamstation-Datasets",
+  "id_short": 976303,
+  "location_name": "South Dakota",
+  "location_type": "state",
+  "repo_name": "tech-ready-restaurants-in-south-dakota-us-sample-976303",
+  "sample_b2_path": "b2-export:BeamStation-ExportFiles/976303/beamstation_976303_restaurants-us-sd_SAMPLE_DIST.csv",
+  "sample_pct": 8.33,
+  "sample_records": 2,
+  "sample_sha256": "e936d8772508e33ee07e7f5d27d2701b8bcc623f0fad8bc1ffb9836deb0430d4",
+  "sample_size_bytes": 23815,
+  "total_records": 24,
+  "updated_at": "2026-04-29T16:43:23.540704+00:00"
+}
