@@ -1,0 +1,12 @@
+{
+  "export_job_id": "809853ca-edc9-4bb6-835a-7e39ff9694ee",
+  "id_short": 976303,
+  "published_at": "2026-04-30T07:47:46Z",
+  "repo_name": "tech-ready-restaurants-in-south-dakota-us-sample-976303",
+  "sample_asset_name": "beamstation_976303_restaurants-us-sd_SAMPLE_DIST.csv",
+  "sample_b2_path": "b2-export:BeamStation-ExportFiles/976303/beamstation_976303_restaurants-us-sd_SAMPLE_DIST.csv",
+  "sample_records": 2,
+  "sample_sha256": "e936d8772508e33ee07e7f5d27d2701b8bcc623f0fad8bc1ffb9836deb0430d4",
+  "sample_size_bytes": 23815,
+  "total_records": 24
+}
